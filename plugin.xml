@@ -1,0 +1,14 @@
+<idea-plugin>
+  <id>com.example.ragplugin</id>
+  <name>RAG Code Generator</name>
+  <vendor>you</vendor>
+
+  <extensions defaultExtensionNs="com.intellij">
+  </extensions>
+
+  <actions>
+    <action id="RAG.Generate" class="com.example.ragplugin.GenerateAction" text="RAG Generate" description="Generate code from context using RAG">
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+  </actions>
+</idea-plugin>

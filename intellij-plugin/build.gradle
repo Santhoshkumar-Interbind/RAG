@@ -1,0 +1,25 @@
+plugins {
+    id 'org.jetbrains.intellij' version '1.15.0'
+    id 'java'
+}
+
+group 'com.example'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.11.0'
+}
+
+intellij {
+    version '2023.3'
+    plugins = ['java']
+}
+
+tasks.withType(JavaCompile) {
+    sourceCompatibility = '11'
+    targetCompatibility = '11'
+}
